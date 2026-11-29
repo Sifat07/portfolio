@@ -1,16 +1,16 @@
 # SIFAT JASIM
 
-**Co-founder, Kichu · Software Engineer**
+**Co-founder and Country Manager, Kichu · Software Engineer**
 
 Dhaka, Bangladesh · [sifatjasim@kichu.dev](mailto:sifatjasim@kichu.dev) · [sifat07.github.io](https://sifat07.github.io/) · [linkedin.com/in/sifatjasim](https://www.linkedin.com/in/sifatjasim/) · [github.com/Sifat07](https://github.com/Sifat07)
 
 ## Summary
 
-Software engineer with 5 years of experience building SaaS and EdTech platforms. Skilled at delivering clean, responsive interfaces and scalable backend systems using modern JavaScript/TypeScript frameworks. Experienced in SaaS migrations, subscription and payment flows and live learning features. Passionate about developer experience, performance optimization and creating products that have meaningful impact on users. Co-founder of Kichu (kichu.dev), building its phone-first merchant app and Rust core. Co-founder and Secretary of Peña Madridista Bangladesh, the first official Real Madrid supporters' club in Bangladesh, and solo builder of its platform (membership, ticketing, analytics).
+Software engineer with 5 years of experience building SaaS and EdTech platforms. Skilled at delivering clean, responsive interfaces and scalable backend systems using modern JavaScript/TypeScript frameworks. Experienced in SaaS migrations, subscription and payment flows and live learning features. Passionate about developer experience, performance optimization and creating products that have meaningful impact on users. Co-founder and Country Manager of Kichu (kichu.dev), building its phone-first merchant app and Rust core. Co-founder and Secretary of Peña Madridista Bangladesh, the first official Real Madrid supporters' club in Bangladesh, and solo builder of its platform (membership, ticketing, analytics).
 
 ## Experience
 
-### Kichu — Co-founder
+### Kichu — Co-founder and Country Manager
 *Dhaka, Bangladesh · Aug 2026 – Present*
 *[kichu.dev](https://kichu.dev/) · Run your whole business from your phone: a platform for small, founder-led businesses.*
 

@@ -51,7 +51,7 @@ export const experienceData = [
   {
     company: "Kichu",
     period: "08/2026 - Present",
-    role: "Co-founder",
+    role: "Co-founder and Country Manager",
     description: "Code and day-to-day admin at Kichu. 600+ commits since August 2026 on the phone-first merchant app (React Native, Expo; English and Bangla) and its backend (Rust): payments and courier features, the team's internal operations tool, and the design boards turned into screens with visual regression tests.",
   },
   {

@@ -42,7 +42,7 @@ const tabs: TabsType = [
 const About = () => {
   const [selectedTab, setSelectedTab] = useState<number>(tabs[0].index);
   return (
-    <Layout title="About" description="About Sifat Jasim: software engineer with 5 years in SaaS and EdTech, now a co-founder of Kichu.">
+    <Layout title="About" description="About Sifat Jasim: software engineer with 5 years in SaaS and EdTech, now co-founder and Country Manager of Kichu.">
       <div className={styles.container}>
         <div className={styles.aboutContainer}>
           <div className={styles.avatarContainer}>
@@ -71,8 +71,8 @@ const About = () => {
               <span className={styles.codeTag}>{"<p>"}</span>
               <p>
                 I&apos;m a software engineer based in Dhaka. After five years at
-                <strong> ngaze</strong> building SaaS and EdTech products, I&apos;m now a co-founder of
-                <a href="https://kichu.dev/">Kichu</a>, a phone-first
+                <strong> ngaze</strong> building SaaS and EdTech products, I&apos;m now a co-founder and
+                Country Manager of <a href="https://kichu.dev/">Kichu</a>, a phone-first
                 platform for small businesses, where I build the merchant app and its Rust core.
               </p>
               <p>
