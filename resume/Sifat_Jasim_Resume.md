@@ -14,7 +14,7 @@ Software engineer with 5 years of experience building SaaS and EdTech platforms.
 *Dhaka, Bangladesh · Aug 2026 – Present*
 *[kichu.dev](https://kichu.dev/) · Run your whole business from your phone: a platform for small, founder-led businesses.*
 
-- Lead Kichu in Bangladesh; **600+ commits** since August 2026 across the merchant app and the core.
+- Code and day-to-day admin; **600+ commits** since August 2026 across the merchant app and the core.
 - Built screens across the **phone-first merchant app** (React Native, Expo; phone, tablet and desktop; English and Bangla): Products, Courier, Returns, Payments, Discounts, Settings and the setup wizard, matched to the design boards and pinned by **visual regression tests**.
 - Shipped **payments and courier** features in the **Rust** backend: bKash, cash on delivery, and Pathao and Steadfast booking.
 - Built the team's **internal operations tool**.
