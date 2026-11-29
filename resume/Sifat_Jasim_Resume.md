@@ -58,7 +58,7 @@ Software engineer with 5 years of experience building SaaS and EdTech platforms.
 ### Peña Madridista Bangladesh
 *[pmadridistabd.com](https://pmadridistabd.com/) · Next.js, Tailwind CSS, TypeScript, Fastify, Prisma, SQL, AWS S3*
 
-- Platform for Bangladesh's official Real Madrid supporters' club, where I am Co-founder and Secretary (founding board, 2019), with a membership system (paid members grew from **76 to about 400** over five seasons; **58%** renewed into 2026-27), article writing, event management and ticket allocation (**111 Real Madrid tickets** over 34 matches).
+- Platform for Bangladesh's official Real Madrid supporters' club, where I am Co-founder and Secretary (founding board, 2019), with a membership system (paid members grew from **76 to 369** over five seasons; **316** in 2026-27; **2,000+** site accounts), article writing, event management and ticket allocation (**111 Real Madrid tickets** over 34 matches).
 - Own feature development end to end, with **2,496 merged pull requests** since March 2025: an in-house analytics and notifications system, bKash and SSLCommerz payments, a Playwright page checker, plus data-integrity, security and CI hardening (audit-trail fixes, order-oversell prevention, log-retention crons).
 
 ### Madridismo Corner
