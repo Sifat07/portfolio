@@ -51,7 +51,7 @@ export const experienceData = [
   {
     company: "Kichu",
     period: "08/2026 - Present",
-    role: "Co-founder and Country Director",
+    role: "Co-founder and Country Manager",
     description: "Co-founder, leading Kichu in Bangladesh. 600+ commits since August 2026 across the phone-first merchant app (React Native, Expo; English and Bangla) and the Rust core. Shipped payments and courier work (bKash refunds that can never pay twice, cash-on-delivery settlement, Pathao and Steadfast booking), built Kichu HQ, the team\'s internal operating tool, and turned the design boards into screens with visual regression tests.",
   },
   {
