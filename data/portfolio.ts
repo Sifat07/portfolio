@@ -51,12 +51,12 @@ export const experienceData = [
   {
     company: "Kichu",
     period: "08/2026 - Present",
-    role: "Co-founder",
-    description: "Test and harden a multi-tenant commerce platform built by fleets of AI coding agents. Fixed OAuth and credential-linking bugs blocking Meta/Instagram/WhatsApp messaging, a shipping-carrier webhook handshake for the Pathao integration, and a mobile SSE session bug. Wrote the payment-provider sandbox runbook and review checklist.",
+    role: "Co-founder and Country Director",
+    description: "Co-founder, leading Kichu in Bangladesh. 600+ commits since August 2026 across the phone-first merchant app (React Native, Expo; English and Bangla) and the Rust core. Shipped payments and courier work (bKash refunds that can never pay twice, cash-on-delivery settlement, Pathao and Steadfast booking), built Kichu HQ, the team\'s internal operating tool, and turned the design boards into screens with visual regression tests.",
   },
   {
     company: "Ngaze, Inc.",
-    period: "12/2022 - 08/2026",
+    period: "12/2022 - 07/2026",
     role: "Software Engineer",
     description: "Collaborated on multi-tenant SaaS architecture implementing subdomain routing and tenant-aware UIs. Built core LMS features including classroom workflows and live interactions, and contributed to contest and practice features used by 1,700+ students across 12 countries (~20k solution submissions over 40 contests). Enhanced platform usability by migrating styles to Tailwind CSS and developing a Lexical-based editor. Improved engineering culture through code reviews and mentoring.",
   },
