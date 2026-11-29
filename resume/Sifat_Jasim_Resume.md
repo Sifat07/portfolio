@@ -68,7 +68,7 @@ Software engineer with 5 years of experience building SaaS and EdTech platforms.
 
 ## Education
 
-- **MIT: Information Technology** — 2021, Institute of Information Technology, University of Dhaka
+- **MIT: Information Technology** — 2022, Institute of Information Technology, University of Dhaka
 - **B.Sc. in Computer Science & Engineering** — 2018, American International University-Bangladesh
 
 ## Skills

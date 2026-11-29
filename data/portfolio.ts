@@ -71,7 +71,7 @@ export const experienceData = [
 export const educationData = [
   {
     institute: "Institute Of Information Technology, University Of Dhaka",
-    period: "2021",
+    period: "2022",
     degree: "Master in Information Technology (MIT)",
     description: "Completed Master in Information Technology.",
   },
