@@ -16,9 +16,9 @@ Software engineer with 5 years of experience building SaaS and EdTech platforms.
 
 - Lead Kichu in Bangladesh; **600+ commits** since August 2026 across the merchant app and the core.
 - Built screens across the **phone-first merchant app** (React Native, Expo; phone, tablet and desktop; English and Bangla): Products, Courier, Returns, Payments, Discounts, Settings and the setup wizard, matched to the design boards and pinned by **visual regression tests**.
-- Shipped **payments and courier** work in the **Rust core**: bKash refunds recorded before they are sent so a lost answer never pays twice, cash-on-delivery settlement that closes on returned parcels, Pathao and Steadfast booking, and parcels stuck with the courier flagged on Today.
-- Built **Kichu HQ**, the team's internal operating tool: goals, services, costs, cash, decisions and weekly updates.
-- Fixed **OAuth scope and credential-linking bugs** blocking Meta/Instagram/WhatsApp messaging, a carrier webhook handshake for the **Pathao integration**, and a **mobile SSE** session bug; hardened identity code (constant-time MAC checks, invited-shop switching).
+- Shipped **payments and courier** features in the **Rust** backend: bKash, cash on delivery, and Pathao and Steadfast booking.
+- Built the team's **internal operations tool**.
+- Fixed **OAuth and credential-linking bugs** in the Meta/Instagram/WhatsApp messaging integrations and a **mobile session** bug.
 
 ### Ngaze, Inc. — Software Engineer
 *Remote, New York · Dec 2022 – Jul 2026*
