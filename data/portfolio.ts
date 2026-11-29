@@ -97,7 +97,7 @@ export const projectsData: Project[] = [
     title: "Peña Madridista Bangladesh",
     description: "The official website and central hub for the Real Madrid supporters' club in Bangladesh, where I am co-founder and Secretary. Built and run end to end as a solo lead.",
     highlights: [
-      "Membership system: paid members grew every season, from 76 (2020-21) to about 400 (2025-26), with 58% renewing into 2026-27",
+      "Membership system: paid members grew every season, from 76 (2020-21) to 369 (2025-26), with 316 so far in 2026-27 and 2,000+ site accounts",
       "Event registration, and ticket-request allocation with priority sorting: 111 Real Madrid match tickets handled over 34 matches",
       "Merch store with bKash and SSLCommerz payments, refunds and audit trail",
       "2,496 merged pull requests since March 2025, with a Playwright and axe-core page checker (UI Sentinel)",
