@@ -97,10 +97,10 @@ export const projectsData: Project[] = [
     title: "Peña Madridista de Bangladesh",
     description: "The official website and central hub for the Real Madrid supporters' club in Bangladesh. Built and run end to end as a solo lead.",
     highlights: [
-      "Membership system with 1,500+ registered users and ~970 memberships",
-      "Event registration (800+ sign-ups) and ticket-request allocation with priority sorting",
-      "Merch store with 380+ orders and online payments",
-      "In-house analytics and notifications: 27k+ tracked events, 3,600+ notifications sent",
+      "Membership system: paid members grew every season, from 76 (2020-21) to about 400 (2025-26), with 58% renewing into 2026-27",
+      "Event registration, and ticket-request allocation with priority sorting: 111 Real Madrid match tickets handled over 34 matches",
+      "Merch store with bKash and SSLCommerz payments, refunds and audit trail",
+      "2,496 merged pull requests since March 2025, with a Playwright and axe-core page checker (UI Sentinel)",
       "Data-integrity, security and CI hardening: audit trail, order-oversell prevention, log-retention crons",
     ],
     tech: ["Next.js", "TypeScript", "Fastify", "Prisma", "AWS S3", "Tailwind CSS"],
@@ -123,10 +123,19 @@ export const projectsData: Project[] = [
     title: "Pathao Merchant SDK",
     description: "An open-source, type-safe Node.js and TypeScript SDK for the Pathao courier Merchant API, published on npm. Covers orders, stores, price calculation and locations, with webhook signature verification and automatic OAuth2 token refresh.",
     highlights: [
-      "3,000+ npm downloads, currently at v2.3.2",
+      "5,600+ npm downloads in the last year, currently at v3.1.0",
       "MIT licensed, with Jest tests and CI",
     ],
     tech: ["TypeScript", "Node.js", "Jest", "npm"],
     link: "https://github.com/Sifat07/pathao-merchant-sdk",
+  },
+  {
+    title: "Steadfast Merchant SDK",
+    description: "An open-source, zero-dependency TypeScript SDK for the Steadfast (Packzy) courier merchant API, published on npm.",
+    highlights: [
+      "1,300+ npm downloads in the last year",
+    ],
+    tech: ["TypeScript", "Node.js", "npm"],
+    link: "https://github.com/Sifat07/steadfast-merchant-sdk",
   },
 ];

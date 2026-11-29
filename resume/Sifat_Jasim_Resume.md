@@ -46,15 +46,20 @@ Software engineer with 5 years of experience building SaaS and EdTech platforms.
 ### Pathao Merchant SDK
 *[github.com/Sifat07/pathao-merchant-sdk](https://github.com/Sifat07/pathao-merchant-sdk) · npm: pathao-merchant-sdk*
 
-- Unofficial, type-safe Node.js and TypeScript SDK for the Pathao courier Merchant API: orders, stores, price calculation, locations, webhook signature verification and automatic OAuth2 token refresh. MIT licensed, with Jest tests and CI.
+- Unofficial, type-safe Node.js and TypeScript SDK for the Pathao courier Merchant API: orders, stores, price calculation, locations, webhook signature verification and automatic OAuth2 token refresh. MIT licensed, with Jest tests and CI. **5,600+ npm downloads** in the last year.
+
+### Steadfast Merchant SDK
+*[github.com/Sifat07/steadfast-merchant-sdk](https://github.com/Sifat07/steadfast-merchant-sdk) · npm: steadfast-merchant-sdk*
+
+- Unofficial, zero-dependency TypeScript SDK for the Steadfast (Packzy) courier merchant API. **1,300+ npm downloads** in the last year.
 
 ## Projects
 
 ### Peña Madridista Bangladesh
 *[pmadridistabd.com](https://pmadridistabd.com/) · Next.js, Tailwind CSS, TypeScript, Fastify, Prisma, SQL, AWS S3*
 
-- Platform for Bangladesh's official Real Madrid supporters' club, where I have been Secretary since its 2019 founding board, with a membership system for **1,500+ registered users** (~970 memberships, 800+ event registrations), article writing, ticket allocation and event management.
-- Own feature development end to end, including an in-house analytics and notifications system (**27k+ tracked events**), plus data-integrity, security and CI hardening (audit-trail fixes, order-oversell prevention, log-retention crons).
+- Platform for Bangladesh's official Real Madrid supporters' club, where I have been Secretary since its 2019 founding board, with a membership system (paid members grew from **76 to about 400** over five seasons; **58%** renewed into 2026-27), article writing, event management and ticket allocation (**111 Real Madrid tickets** over 34 matches).
+- Own feature development end to end, with **2,496 merged pull requests** since March 2025: an in-house analytics and notifications system, bKash and SSLCommerz payments, a Playwright page checker, plus data-integrity, security and CI hardening (audit-trail fixes, order-oversell prevention, log-retention crons).
 
 ### Madridismo Corner
 *[madridismocorner.com](https://www.madridismocorner.com/) · Next.js, Supabase, Tailwind CSS, TypeScript, Pathao SDK*
