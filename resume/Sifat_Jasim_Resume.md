@@ -6,7 +6,7 @@ Dhaka, Bangladesh · [sifatjasim@kichu.dev](mailto:sifatjasim@kichu.dev) · [sif
 
 ## Summary
 
-Software engineer with 5 years of experience building SaaS and EdTech platforms. Skilled at delivering clean, responsive interfaces and scalable backend systems using modern JavaScript/TypeScript frameworks. Experienced in SaaS migrations, subscription and payment flows and live learning features. Passionate about developer experience, performance optimization and creating products that have meaningful impact on users. Co-founder of Kichu (kichu.dev), building its phone-first merchant app and Rust core. Secretary of Peña Madridista Bangladesh, the first official Real Madrid supporters' club in Bangladesh, and solo builder of its platform (membership, ticketing, analytics).
+Software engineer with 5 years of experience building SaaS and EdTech platforms. Skilled at delivering clean, responsive interfaces and scalable backend systems using modern JavaScript/TypeScript frameworks. Experienced in SaaS migrations, subscription and payment flows and live learning features. Passionate about developer experience, performance optimization and creating products that have meaningful impact on users. Co-founder of Kichu (kichu.dev), building its phone-first merchant app and Rust core. Co-founder and Secretary of Peña Madridista Bangladesh, the first official Real Madrid supporters' club in Bangladesh, and solo builder of its platform (membership, ticketing, analytics).
 
 ## Experience
 
@@ -58,7 +58,7 @@ Software engineer with 5 years of experience building SaaS and EdTech platforms.
 ### Peña Madridista Bangladesh
 *[pmadridistabd.com](https://pmadridistabd.com/) · Next.js, Tailwind CSS, TypeScript, Fastify, Prisma, SQL, AWS S3*
 
-- Platform for Bangladesh's official Real Madrid supporters' club, where I have been Secretary since its 2019 founding board, with a membership system (paid members grew from **76 to about 400** over five seasons; **58%** renewed into 2026-27), article writing, event management and ticket allocation (**111 Real Madrid tickets** over 34 matches).
+- Platform for Bangladesh's official Real Madrid supporters' club, where I am Co-founder and Secretary (founding board, 2019), with a membership system (paid members grew from **76 to about 400** over five seasons; **58%** renewed into 2026-27), article writing, event management and ticket allocation (**111 Real Madrid tickets** over 34 matches).
 - Own feature development end to end, with **2,496 merged pull requests** since March 2025: an in-house analytics and notifications system, bKash and SSLCommerz payments, a Playwright page checker, plus data-integrity, security and CI hardening (audit-trail fixes, order-oversell prevention, log-retention crons).
 
 ### Madridismo Corner
