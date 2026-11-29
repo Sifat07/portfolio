@@ -94,7 +94,7 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
-    title: "Peña Madridista de Bangladesh",
+    title: "Peña Madridista Bangladesh",
     description: "The official website and central hub for the Real Madrid supporters' club in Bangladesh, where I am co-founder and Secretary. Built and run end to end as a solo lead.",
     highlights: [
       "Membership system: paid members grew every season, from 76 (2020-21) to about 400 (2025-26), with 58% renewing into 2026-27",
