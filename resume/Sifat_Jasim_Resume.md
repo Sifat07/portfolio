@@ -6,7 +6,7 @@ Dhaka, Bangladesh · [sifatjasim@kichu.dev](mailto:sifatjasim@kichu.dev) · [sif
 
 ## Summary
 
-Software engineer with 5 years of experience building SaaS and EdTech platforms. Skilled at delivering clean, responsive interfaces and scalable backend systems using modern JavaScript/TypeScript frameworks. Experienced in SaaS migrations, subscription and payment flows and live learning features. Passionate about developer experience, performance optimization and creating products that have meaningful impact on users. Co-founder and Country Manager of Kichu (kichu.dev), building its phone-first merchant app and Rust core. Secretary of Peña Madridista Bangladesh, the first official Real Madrid supporters' club in Bangladesh, and solo builder of its platform (membership, ticketing, analytics).
+Software engineer with 5 years of experience building SaaS and EdTech platforms. Skilled at delivering clean, responsive interfaces and scalable backend systems using modern JavaScript/TypeScript frameworks. Experienced in SaaS migrations, subscription and payment flows and live learning features. Passionate about developer experience, performance optimization and creating products that have meaningful impact on users. Co-founder and Country Manager of Kichu (kichu.dev), building its phone-first merchant app and Rust core. Co-founder and Secretary of Peña Madridista Bangladesh, the first official Real Madrid supporters' club in Bangladesh, and solo builder of its platform (membership, ticketing, analytics).
 
 ## Experience
 
@@ -14,11 +14,11 @@ Software engineer with 5 years of experience building SaaS and EdTech platforms.
 *Dhaka, Bangladesh · Aug 2026 – Present*
 *[kichu.dev](https://kichu.dev/) · Run your whole business from your phone: a platform for small, founder-led businesses.*
 
-- Lead Kichu in Bangladesh; **600+ commits** since August 2026 across the merchant app and the core.
+- Code and day-to-day admin; **600+ commits** since August 2026 across the merchant app and the core.
 - Built screens across the **phone-first merchant app** (React Native, Expo; phone, tablet and desktop; English and Bangla): Products, Courier, Returns, Payments, Discounts, Settings and the setup wizard, matched to the design boards and pinned by **visual regression tests**.
-- Shipped **payments and courier** work in the **Rust core**: bKash refunds recorded before they are sent so a lost answer never pays twice, cash-on-delivery settlement that closes on returned parcels, Pathao and Steadfast booking, and parcels stuck with the courier flagged on Today.
-- Built **Kichu HQ**, the team's internal operating tool: goals, services, costs, cash, decisions and weekly updates.
-- Fixed **OAuth scope and credential-linking bugs** blocking Meta/Instagram/WhatsApp messaging, a carrier webhook handshake for the **Pathao integration**, and a **mobile SSE** session bug; hardened identity code (constant-time MAC checks, invited-shop switching).
+- Shipped **payments and courier** features in the **Rust** backend: bKash, cash on delivery, and Pathao and Steadfast booking.
+- Built the team's **internal operations tool**.
+- Fixed **OAuth and credential-linking bugs** in the Meta/Instagram/WhatsApp messaging integrations and a **mobile session** bug.
 
 ### Ngaze, Inc. — Software Engineer
 *Remote, New York · Dec 2022 – Jul 2026*
@@ -46,15 +46,20 @@ Software engineer with 5 years of experience building SaaS and EdTech platforms.
 ### Pathao Merchant SDK
 *[github.com/Sifat07/pathao-merchant-sdk](https://github.com/Sifat07/pathao-merchant-sdk) · npm: pathao-merchant-sdk*
 
-- Unofficial, type-safe Node.js and TypeScript SDK for the Pathao courier Merchant API: orders, stores, price calculation, locations, webhook signature verification and automatic OAuth2 token refresh. MIT licensed, with Jest tests and CI.
+- Unofficial, type-safe Node.js and TypeScript SDK for the Pathao courier Merchant API: orders, stores, price calculation, locations, webhook signature verification and automatic OAuth2 token refresh. MIT licensed, with Jest tests and CI. **5,600+ npm downloads** in the last year.
+
+### Steadfast Merchant SDK
+*[github.com/Sifat07/steadfast-merchant-sdk](https://github.com/Sifat07/steadfast-merchant-sdk) · npm: steadfast-merchant-sdk*
+
+- Unofficial, zero-dependency TypeScript SDK for the Steadfast (Packzy) courier merchant API. **1,300+ npm downloads** in the last year.
 
 ## Projects
 
 ### Peña Madridista Bangladesh
 *[pmadridistabd.com](https://pmadridistabd.com/) · Next.js, Tailwind CSS, TypeScript, Fastify, Prisma, SQL, AWS S3*
 
-- Platform for Bangladesh's official Real Madrid supporters' club, where I have been Secretary since its 2019 founding board, with a membership system for **1,500+ registered users** (~970 memberships, 800+ event registrations), article writing, ticket allocation and event management.
-- Own feature development end to end, including an in-house analytics and notifications system (**27k+ tracked events**), plus data-integrity, security and CI hardening (audit-trail fixes, order-oversell prevention, log-retention crons).
+- Platform for Bangladesh's official Real Madrid supporters' club, where I am Co-founder and Secretary (founding board, 2019), with a membership system (paid members grew from **76 to about 400** over five seasons; **58%** renewed into 2026-27), article writing, event management and ticket allocation (**111 Real Madrid tickets** over 34 matches).
+- Own feature development end to end, with **2,496 merged pull requests** since March 2025: an in-house analytics and notifications system, bKash and SSLCommerz payments, a Playwright page checker, plus data-integrity, security and CI hardening (audit-trail fixes, order-oversell prevention, log-retention crons).
 
 ### Madridismo Corner
 *[madridismocorner.com](https://www.madridismocorner.com/) · Next.js, Supabase, Tailwind CSS, TypeScript, Pathao SDK*
@@ -63,7 +68,7 @@ Software engineer with 5 years of experience building SaaS and EdTech platforms.
 
 ## Education
 
-- **MIT: Information Technology** — 2021, Institute of Information Technology, University of Dhaka
+- **MIT: Information Technology** — 2022, Institute of Information Technology, University of Dhaka
 - **B.Sc. in Computer Science & Engineering** — 2018, American International University-Bangladesh
 
 ## Skills

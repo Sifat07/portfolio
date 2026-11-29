@@ -52,7 +52,7 @@ export const experienceData = [
     company: "Kichu",
     period: "08/2026 - Present",
     role: "Co-founder and Country Manager",
-    description: "Leading Kichu in Bangladesh. 600+ commits since August 2026 across the phone-first merchant app (React Native, Expo; English and Bangla) and the Rust core. Shipped payments and courier work (bKash refunds that can never pay twice, cash-on-delivery settlement, Pathao and Steadfast booking), built Kichu HQ, the team\'s internal operating tool, and turned the design boards into screens with visual regression tests.",
+    description: "Code and day-to-day admin at Kichu. 600+ commits since August 2026 on the phone-first merchant app (React Native, Expo; English and Bangla) and its backend (Rust): payments and courier features, the team's internal operations tool, and the design boards turned into screens with visual regression tests.",
   },
   {
     company: "Ngaze, Inc.",
@@ -71,7 +71,7 @@ export const experienceData = [
 export const educationData = [
   {
     institute: "Institute Of Information Technology, University Of Dhaka",
-    period: "2021",
+    period: "2022",
     degree: "Master in Information Technology (MIT)",
     description: "Completed Master in Information Technology.",
   },
@@ -95,12 +95,12 @@ export interface Project {
 export const projectsData: Project[] = [
   {
     title: "Peña Madridista de Bangladesh",
-    description: "The official website and central hub for the Real Madrid supporters' club in Bangladesh. Built and run end to end as a solo lead.",
+    description: "The official website and central hub for the Real Madrid supporters' club in Bangladesh, where I am co-founder and Secretary. Built and run end to end as a solo lead.",
     highlights: [
-      "Membership system with 1,500+ registered users and ~970 memberships",
-      "Event registration (800+ sign-ups) and ticket-request allocation with priority sorting",
-      "Merch store with 380+ orders and online payments",
-      "In-house analytics and notifications: 27k+ tracked events, 3,600+ notifications sent",
+      "Membership system: paid members grew every season, from 76 (2020-21) to about 400 (2025-26), with 58% renewing into 2026-27",
+      "Event registration, and ticket-request allocation with priority sorting: 111 Real Madrid match tickets handled over 34 matches",
+      "Merch store with bKash and SSLCommerz payments, refunds and audit trail",
+      "2,496 merged pull requests since March 2025, with a Playwright and axe-core page checker (UI Sentinel)",
       "Data-integrity, security and CI hardening: audit trail, order-oversell prevention, log-retention crons",
     ],
     tech: ["Next.js", "TypeScript", "Fastify", "Prisma", "AWS S3", "Tailwind CSS"],
@@ -123,10 +123,19 @@ export const projectsData: Project[] = [
     title: "Pathao Merchant SDK",
     description: "An open-source, type-safe Node.js and TypeScript SDK for the Pathao courier Merchant API, published on npm. Covers orders, stores, price calculation and locations, with webhook signature verification and automatic OAuth2 token refresh.",
     highlights: [
-      "3,000+ npm downloads, currently at v2.3.2",
+      "5,600+ npm downloads in the last year, currently at v3.1.0",
       "MIT licensed, with Jest tests and CI",
     ],
     tech: ["TypeScript", "Node.js", "Jest", "npm"],
     link: "https://github.com/Sifat07/pathao-merchant-sdk",
+  },
+  {
+    title: "Steadfast Merchant SDK",
+    description: "An open-source, zero-dependency TypeScript SDK for the Steadfast (Packzy) courier merchant API, published on npm.",
+    highlights: [
+      "1,300+ npm downloads in the last year",
+    ],
+    tech: ["TypeScript", "Node.js", "npm"],
+    link: "https://github.com/Sifat07/steadfast-merchant-sdk",
   },
 ];
