@@ -1,27 +1,27 @@
 # SIFAT JASIM
 
-**Co-founder, Kichu · Software Engineer**
+**Co-founder and Country Manager, Kichu · Software Engineer**
 
 Dhaka, Bangladesh · [sifatjasim@kichu.dev](mailto:sifatjasim@kichu.dev) · [sifat07.github.io](https://sifat07.github.io/) · [linkedin.com/in/sifatjasim](https://www.linkedin.com/in/sifatjasim/) · [github.com/Sifat07](https://github.com/Sifat07)
 
 ## Summary
 
-Software engineer with 5 years of experience building SaaS and EdTech platforms. Skilled at delivering clean, responsive interfaces and scalable backend systems using modern JavaScript/TypeScript frameworks. Experienced in SaaS migrations, subscription and payment flows and live learning features. Passionate about developer experience, performance optimization and creating products that have meaningful impact on users. Co-founder of Kichu (kichu.dev), testing and hardening a platform whose code is written largely by AI agents. Secretary of Peña Madridista Bangladesh, the first official Real Madrid supporters' club in Bangladesh, and solo builder of its platform (membership, ticketing, analytics).
+Software engineer with 5 years of experience building SaaS and EdTech platforms. Skilled at delivering clean, responsive interfaces and scalable backend systems using modern JavaScript/TypeScript frameworks. Experienced in SaaS migrations, subscription and payment flows and live learning features. Passionate about developer experience, performance optimization and creating products that have meaningful impact on users. Co-founder and Country Manager of Kichu (kichu.dev), building its phone-first merchant app and Rust core. Secretary of Peña Madridista Bangladesh, the first official Real Madrid supporters' club in Bangladesh, and solo builder of its platform (membership, ticketing, analytics).
 
 ## Experience
 
-### Kichu — Co-founder
-*Remote · Aug 2026 – Present*
-*[kichu.dev](https://kichu.dev/) · Run your whole business from your phone: a platform for small, founder-led businesses, with code written largely by AI coding agents.*
+### Kichu — Co-founder and Country Manager
+*Dhaka, Bangladesh · Aug 2026 – Present*
+*[kichu.dev](https://kichu.dev/) · Run your whole business from your phone: a platform for small, founder-led businesses.*
 
-- Test and harden a multi-tenant commerce platform built by fleets of AI coding agents, finding and fixing the integration bugs that volume-at-speed development lets through.
-- Fixed **OAuth scope and credential-linking bugs** blocking Meta/Instagram/WhatsApp messaging integrations, **restoring merchant inbox replies**.
-- Fixed a shipping-carrier webhook handshake and simplified an address-booking flow for the **Pathao integration**, plus added **cancel-shipment support** to the carrier interface.
-- Fixed a session bug where the **mobile SSE stream** silently dropped the web login cookie.
-- Wrote a **PSP sandbox runbook** and review checklist to give third-party payment integrations a repeatable test path.
+- Lead Kichu in Bangladesh; **600+ commits** since August 2026 across the merchant app and the core.
+- Built screens across the **phone-first merchant app** (React Native, Expo; phone, tablet and desktop; English and Bangla): Products, Courier, Returns, Payments, Discounts, Settings and the setup wizard, matched to the design boards and pinned by **visual regression tests**.
+- Shipped **payments and courier** work in the **Rust core**: bKash refunds recorded before they are sent so a lost answer never pays twice, cash-on-delivery settlement that closes on returned parcels, Pathao and Steadfast booking, and parcels stuck with the courier flagged on Today.
+- Built **Kichu HQ**, the team's internal operating tool: goals, services, costs, cash, decisions and weekly updates.
+- Fixed **OAuth scope and credential-linking bugs** blocking Meta/Instagram/WhatsApp messaging, a carrier webhook handshake for the **Pathao integration**, and a **mobile SSE** session bug; hardened identity code (constant-time MAC checks, invited-shop switching).
 
 ### Ngaze, Inc. — Software Engineer
-*Remote, New York · Dec 2022 – Aug 2026*
+*Remote, New York · Dec 2022 – Jul 2026*
 *Multi-tenant SaaS learning platform serving schools and institutions.*
 
 - Collaborated on multi-tenant SaaS architecture implementing **subdomain routing, organization onboarding and tenant-aware UIs** that enabled segmented deployments for different institutions.
